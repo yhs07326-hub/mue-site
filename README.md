@@ -33,3 +33,8 @@ GitHub Pages용 정적 사이트입니다. 이 폴더 안의 내용을 리포 �
 
 ## 글꼴
 Instrument Sans / Instrument Serif / Pretendard (모두 OFL, `assets/fonts/licenses/`).
+
+## 화면 크기별 레이아웃
+- 720px 미만: 모바일(한 줄 배치, MENU 버튼) / 720px 이상: 태블릿·PC(사진과 글 2단) / 1024px 미만: 태블릿용 여백 조정
+- 좌우 여백은 `style.css` 맨 위 `--pad` 한 곳에서 바꿉니다. 넓은 모니터에서도 내용은 1344px 안에 머뭅니다.
+- `style.css`를 고치면 각 HTML의 `style.css?v=` 뒤 숫자도 바꿔야 방문자에게 바로 보입니다.
